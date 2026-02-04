@@ -1,0 +1,126 @@
+.editor-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.editor-controls {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  flex-wrap: wrap;
+}
+
+.editor-control-btn,
+.editor-save-btn {
+  padding: 8px 16px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.editor-controls-spacer {
+  flex: 1;
+  min-width: 16px;
+}
+
+.editor-control-btn:hover:not(:disabled),
+.editor-save-btn:hover:not(:disabled) {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.editor-control-btn:disabled,
+.editor-save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.editor-save-btn {
+  margin-left: auto;
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.editor-save-btn:hover:not(:disabled) {
+  background: #0056b3;
+  border-color: #0056b3;
+}
+
+.editor-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Quill editor customization */
+.editor-content .ql-container {
+  font-size: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: calc(100% - 42px);
+}
+
+.editor-content .ql-editor {
+  min-height: 400px;
+  padding: 40px;
+}
+
+.editor-content .ql-editor.ql-blank::before {
+  font-style: italic;
+  color: #adb5bd;
+}
+
+/* Toolbar styling */
+.editor-content .ql-toolbar {
+  border: none;
+  border-bottom: 1px solid #dee2e6;
+  background: white;
+}
+
+.editor-content .ql-toolbar button:hover,
+.editor-content .ql-toolbar button:focus,
+.editor-content .ql-toolbar button.ql-active {
+  color: #007bff;
+}
+
+.editor-content .ql-toolbar .ql-stroke {
+  stroke: #495057;
+}
+
+.editor-content .ql-toolbar button:hover .ql-stroke,
+.editor-content .ql-toolbar button:focus .ql-stroke,
+.editor-content .ql-toolbar button.ql-active .ql-stroke {
+  stroke: #007bff;
+}
+
+.editor-content .ql-toolbar .ql-fill {
+  fill: #495057;
+}
+
+.editor-content .ql-toolbar button:hover .ql-fill,
+.editor-content .ql-toolbar button:focus .ql-fill,
+.editor-content .ql-toolbar button.ql-active .ql-fill {
+  fill: #007bff;
+}
+
+/* Alignment styles */
+.ql-align-center {
+  text-align: center;
+}
+
+.ql-align-right {
+  text-align: right;
+}
+
+.ql-align-justify {
+  text-align: justify;
+}
